@@ -13,10 +13,10 @@ A custom implementation of the standard C `printf` function, developed as part o
 | `%i` | Prints a signed integer in base 10 |
 
 ## Collaboration & Task Division
-This project was developed collaboratively by **Sharaa Abdullah Al-Shahrani (`SharaaA1`)** and **Layan**. Responsibilities were divided as follows:
+This project was developed collaboratively by **Sharaa Abdullah Al-Shahrani (`SharaaA1`)** and **Layan Alabdi (`layansaeed76-dotcom`)**. Responsibilities were divided as follows:
 
-* **Task 0 (`%c`, `%s`, `%%`):** Implemented by **Sharaa** — set up the repository structure, `main.h` header, `_putchar.c`, and core `_printf` parsing logic for characters, strings, and literal percent signs.
-* **Task 1 (`%d`, `%i`):** Implemented by **Layan** — added integer conversion handling (`print_int` and `print_unsigned` helper functions) for signed decimal integers.
+* **Task 0 (`%c`, `%s`, `%%`):** Implemented by **Sharaa (`SharaaA1`)** — set up the repository structure, `main.h` header, `_putchar.c`, and core `_printf` parsing logic for characters, strings, and literal percent signs.
+* **Task 1 (`%d`, `%i`):** Implemented by **Layan Alabdi (`layansaeed76-dotcom`)** — added integer conversion handling (`print_int` and `print_unsigned` helper functions) for signed decimal integers.
 * **Integration & Workflow:** Task 1 was initially developed in a separate repository; it was then migrated into a dedicated branch (`task-1-printf-d-i`), reviewed, and merged into `main` via **Pull Request #1** in this single shared repository so that the entire codebase is unified, clean, and tested together.
 
 ## Requirements and Constraints
